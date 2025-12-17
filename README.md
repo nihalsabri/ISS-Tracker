@@ -2,8 +2,7 @@
 
 > **Built by CosmoCoder Nihal**
 
-Live Demo: [https://nihaorbit.live](https://nihaorbit.live)  
-YouTube: [CosmoCoder Niha](https://youtube.com/@CosmoCoderNiha)  
+YouTube: [CosmoCoder Nihal](https://youtube.com/@CosmoCoderNihal)  
 Built by: **Nihal**
 
 ---
@@ -25,21 +24,6 @@ Built by: **Nihal**
 - **Icons**: lucide-react  
 - **Styling**: Tailwind CSS  
 - **Data**: `https://api.wheretheiss.at/v1/satellites/25544`  
-
-
----
-
-## Project Structure
-
-src/
-├── components/
-│   └── ISSTracker.jsx     Live map + data
-├── App.jsx                Entry point
-├── main.jsx               React root
-├── index.html
-└── assets/
-    └── iss-icon.png       Custom marker
-
 
 ---
 
